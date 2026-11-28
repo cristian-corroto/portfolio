@@ -117,8 +117,8 @@ export const proyectos: Proyecto[] = [
     },
     diagrama: {
       src: "/proyectos/redline-arquitectura.webp",
-      alt: "Arquitectura de REDLINE/26: una tarea programada en GitHub Actions lee la API pública de resultados, motogp.mjs calcula la temporada y la guarda en Cloudflare KV; la web la pide a /api/season y live.js genera los datos y titulares de las 5 páginas; si la API cae, usa una copia de respaldo.",
-      pie: "Cómo se mantiene sola: GitHub Actions calcula la temporada, Cloudflare la guarda y la web la lee de ahí. Si algo falla, tira de una copia de respaldo.",
+      alt: "Arquitectura de REDLINE/26: una tarea programada en GitHub Actions lee la API pública de resultados, motogp.mjs calcula la temporada y la publica como archivo en GitHub Pages, con una réplica en Cloudflare; la web la pide a /api/season y live.js genera los datos y titulares de las 5 páginas; si la API cae, usa una copia de respaldo.",
+      pie: "Cómo se mantiene sola: GitHub Actions calcula la temporada, la publica junto a la web y la web la lee de ahí. Si algo falla, tira de una copia de respaldo.",
     },
     estado: "Publicada · datos oficiales en tiempo real",
     estadoCorto: "Datos en tiempo real",
@@ -126,19 +126,20 @@ export const proyectos: Proyecto[] = [
     objetivo:
       "Hacer una web del Mundial de MotoGP 2026 que se vea como una retransmisión y que se mantenga al día sola: calendario, resultados y clasificación de MotoGP, Moto2 y Moto3.",
     como: [
-      "Datos oficiales en tiempo real: un proceso programado en GitHub Actions consulta la API de resultados de MotoGP cada 30 minutos en fin de semana de carrera, guarda los datos en Cloudflare y la web se actualiza sola, sin tocar el código ni volver a publicar.",
-      "Ese proceso calcula ganadores, poles, la clasificación de las tres categorías, el mundial de constructores y la hora de la próxima carrera (local y en España); una función de Cloudflare sirve el resultado al instante, sin depender de que la API responda en ese momento.",
+      "Datos oficiales en tiempo real: un proceso programado en GitHub Actions consulta la API de resultados de MotoGP cada 30 minutos en fin de semana de carrera, publica los datos junto a la web y esta se actualiza sola, sin tocar el código.",
+      "Ese proceso calcula ganadores, poles, la clasificación de las tres categorías, el mundial de constructores y la hora de la próxima carrera (local y en España); la web lee ese resultado al instante, sin depender de que la API responda en ese momento.",
       "Si la API no responde, la web muestra la última copia guardada; nunca se queda en blanco. También contempla carreras canceladas, banderas rojas con nueva salida y el final de temporada.",
       "Los titulares y las frases de la portada se escriben solos a partir de los datos: quién lidera, por cuántos puntos y quién ya es campeón.",
       "Web en HTML, CSS y JavaScript, sin compilar, con cinco páginas. Animaciones con GSAP y ScrollTrigger, desplazamiento suave con Lenis y efectos 3D con Three.js (WebGL).",
       "La página de circuitos dibuja la ruta del Mundial en un mapa SVG hecho a mano, con una ampliación de Europa.",
     ],
     estadoDetalle: [
-      "Publicada en Cloudflare Pages, con las cinco páginas funcionando en ordenador y en móvil.",
+      "Publicada en GitHub Pages, con las cinco páginas funcionando en ordenador y en móvil.",
+      "Réplica completa en Cloudflare Pages (con Functions y KV), que se actualiza a la vez: si un proveedor falla o lo bloquean, basta con cambiar el DNS para seguir en línea.",
       "Datos oficiales en tiempo real: resultados, clasificaciones y próxima carrera se actualizan solos durante toda la temporada.",
       "Sin logos, fotos ni marcas oficiales: el trazado de la portada es una ilustración.",
     ],
-    tecnologias: ["HTML", "CSS", "JavaScript", "Cloudflare Pages Functions", "Cloudflare KV", "GitHub Actions", "API REST", "GSAP", "ScrollTrigger", "Lenis", "Three.js", "SVG"],
+    tecnologias: ["HTML", "CSS", "JavaScript", "GitHub Actions", "GitHub Pages", "Cloudflare Pages Functions", "Cloudflare KV", "API REST", "GSAP", "ScrollTrigger", "Lenis", "Three.js", "SVG"],
     ia: "Apoyo intensivo de IA en el código, en las animaciones y en la integración con la API de datos.",
     yo: "Yo planteé la idea: que la web se sintiera como una retransmisión de televisión. Elegí el estilo y las animaciones, revisé cada pantalla y pedí cambios hasta que la portada estuvo a la altura. Cuando actualizar los datos a mano tras cada GP se volvió un problema, propuse que la web se actualizara sola y comprobé que los datos coincidieran con los oficiales.",
     enlaces: [
@@ -163,10 +164,10 @@ export const proyectos: Proyecto[] = [
     como: [
       "Página de una sola pantalla en HTML, CSS y JavaScript, con secciones que explican cómo funciona la app y qué significan sus tres niveles de alerta.",
       "Animaciones al hacer scroll y un mockup del móvil con la interfaz de la app.",
-      "Publicada en Cloudflare Pages, en un plan gratuito.",
+      "Publicada en GitHub Pages, en un plan gratuito, y se vuelve a publicar sola con cada cambio.",
     ],
     estadoDetalle: ["Publicada y accesible desde cualquier dispositivo."],
-    tecnologias: ["HTML", "CSS", "JavaScript", "Cloudflare Pages"],
+    tecnologias: ["HTML", "CSS", "JavaScript", "GitHub Pages", "GitHub Actions"],
     ia: "Hecha con apoyo de IA.",
     yo: "Yo decidí qué contar y revisé que cada dato fuera cierto: sin «tiempo real» ni cifras infladas.",
     enlaces: [{ texto: "Ver la web", href: "https://saferoute.cristiancorroto.com/" }],

@@ -20,7 +20,7 @@ La web se ve bien en móvil, tableta y ordenador.
 
 ## Cómo está hecha
 
-Con Next.js (React), TypeScript y Tailwind CSS, y Framer Motion para las animaciones. Es una web estática, sin servidor propio, publicada en Cloudflare Pages y desplegada automáticamente con GitHub Actions en cada cambio.
+Con Next.js (React), TypeScript y Tailwind CSS, y Framer Motion para las animaciones. Es una web estática, sin servidor propio, publicada en GitHub Pages y desplegada automáticamente con GitHub Actions en cada cambio, con una copia en Cloudflare Pages como respaldo.
 
 ## Si quieres ejecutarla en tu ordenador
 
