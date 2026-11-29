@@ -142,7 +142,7 @@ export const proyectos: Proyecto[] = [
     ],
     estadoDetalle: [
       "Publicada para la clienta en Cloudflare Pages, con una dirección a nombre del negocio.",
-      "En vista previa: no aparece en Google hasta que la clienta dé el visto bueno final.",
+      "Aprobada por la clienta y abierta a buscadores.",
       "Las fotos de los perros son reales; las ilustraciones de la portada proceden de la plantilla de referencia.",
     ],
     tecnologias: ["HTML", "CSS", "JavaScript", "Lenis", "IntersectionObserver", "Cloudflare Pages"],
