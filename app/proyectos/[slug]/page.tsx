@@ -129,6 +129,40 @@ export default async function PaginaProyecto({ params }: Props) {
             </figure>
           )}
 
+          {p.galeria && p.galeria.length > 0 && (
+            <section className="mt-14" aria-labelledby="galeria">
+              <h2 id="galeria" className="rotulo-medio text-3xl">
+                Más capturas
+              </h2>
+              <div className="mt-6 grid gap-6 md:grid-cols-2">
+                {p.galeria
+                  .filter((g) => !g.movil)
+                  .map((g, k) => (
+                    <figure key={g.src} className={k === 0 && p.galeria!.filter((x) => !x.movil).length % 2 === 1 ? "md:col-span-2" : ""}>
+                      <div className="overflow-hidden rounded-[18px] bg-anden p-3 ring-1 ring-white/10 sm:p-4">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src={g.src} alt={g.alt} loading="lazy" decoding="async" className="w-full rounded-lg" />
+                      </div>
+                      {g.pie && <figcaption className="mt-3 text-sm text-suave">{g.pie}</figcaption>}
+                    </figure>
+                  ))}
+              </div>
+              {p.galeria.some((g) => g.movil) && (
+                <figure className="mt-8">
+                  <div className="grid grid-cols-3 gap-3 rounded-[22px] bg-anden p-4 sm:gap-6 sm:p-8">
+                    {p.galeria
+                      .filter((g) => g.movil)
+                      .map((g) => (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img key={g.src} src={g.src} alt={g.alt} loading="lazy" decoding="async" className="mx-auto w-full max-w-[240px] rounded-xl ring-1 ring-white/15" />
+                      ))}
+                  </div>
+                  <figcaption className="mt-3 text-sm text-suave">En el móvil.</figcaption>
+                </figure>
+              )}
+            </section>
+          )}
+
           {/* Las dos líneas: qué hice yo y qué hizo la IA */}
           <section className="mt-14" aria-labelledby="quien">
             <h2 id="quien" className="rotulo text-4xl sm:text-5xl">
