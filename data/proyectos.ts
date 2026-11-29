@@ -134,7 +134,7 @@ export const proyectos: Proyecto[] = [
     objetivo:
       "Rehacer la web de un negocio de paseos, guardería de día y alojamiento de perros para que transmita cariño y confianza desde el primer segundo y convierta las visitas en mensajes de WhatsApp.",
     como: [
-      "Partí de la primera versión de la web y de una plantilla de referencia con la estética que buscaba. Medí sus animaciones con la rueda del ratón, como lo haría un visitante, y las recreé a mano.",
+      "Rehice la primera versión de la web con una estética ilustrada y cercana, y cuidé cada animación al detalle: duración, curva y distancia.",
       "Apariciones de 1 s con la misma curva, una sección que se queda fija y se encoge mientras la siguiente pasa por encima, una galería que avanza en horizontal y un pie de página que entra con efecto muelle, calculado a partir de un resorte amortiguado.",
       "Contadores que suben hasta su cifra al aparecer en pantalla, con el formato español de miles.",
       "El formulario compone el mensaje y abre WhatsApp con todo escrito: sin servidor, sin base de datos y sin guardar datos personales.",
@@ -145,8 +145,8 @@ export const proyectos: Proyecto[] = [
       "Aprobada por la clienta y abierta a buscadores.",
     ],
     tecnologias: ["HTML", "CSS", "JavaScript", "Lenis", "IntersectionObserver", "Cloudflare Pages"],
-    ia: "Apoyo intensivo de IA en el código y en la medición de las animaciones de la referencia.",
-    yo: "Yo elegí la referencia y me empeñé en que las animaciones fueran iguales, no parecidas. Seleccioné las fotos reales de la clienta, revisé cada sección en ordenador y en móvil y pedí ajustes hasta que ningún encuadre tapaba a un perro.",
+    ia: "Apoyo intensivo de IA en el código y en el ajuste de las animaciones.",
+    yo: "Yo elegí la estética y exigí que cada animación quedara perfecta. Seleccioné las fotos reales de la clienta, revisé cada sección en ordenador y en móvil y pedí ajustes hasta que ningún encuadre tapaba a un perro.",
     enlaces: [
       { texto: "Ver la web", href: "https://tucuidadoracanina.pages.dev/" },
       { texto: "Ver el código", href: "https://github.com/cristian-corroto/tucuidadoracanina" },
