@@ -36,7 +36,7 @@ const ESCRITORIO: Mapa = {
     [774, 6],
     [1040, 6],
   ],
-  posiciones: [290, 880, 985, 400, 805],
+  posiciones: [290, 885, 772, 395, 992, 510],
   paradas: [
     { u: 627, v: -80, texto: "Cómo trabajo", href: "#ia" },
     { u: 627, v: 80, texto: "Trayectoria", href: "#formacion" },
@@ -61,7 +61,7 @@ const MOVIL: Mapa = {
     [558, 6],
     [920, 6],
   ],
-  posiciones: [230, 680, 790, 330, 600],
+  posiciones: [230, 330, 465, 600, 680, 790],
   paradas: [],
   uFinal: 920,
   uRotulos: 40,

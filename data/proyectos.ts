@@ -13,6 +13,8 @@ export type Proyecto = {
   video?: { src: string; poster: string; pie?: string };
   // Diagrama de cómo funciona por dentro (opcional), a ancho completo.
   diagrama?: { src: string; alt: string; pie?: string };
+  // Más capturas (opcional): las de escritorio en rejilla y las de móvil en fila.
+  galeria?: { src: string; alt: string; pie?: string; movil?: boolean }[];
   icono?: string;
   estado: string;
   estadoCorto: string;
@@ -29,6 +31,48 @@ export type Proyecto = {
 };
 
 export const proyectos: Proyecto[] = [
+  {
+    slug: "jothanph-fotografia",
+    titulo: "JothanPh Fotografía",
+    tipo: "Web completa",
+    fecha: "2026",
+    resumen:
+      "Web real de un fotógrafo de Madrid, ya en su dominio y con clientes de verdad: área de clientes, sesiones privadas, venta de fotos y panel de administración.",
+    imagen: "/proyectos/jothanph-portada.webp",
+    encuadre: "captura",
+    pieImagen: "Página de inicio en jothanfotografia.es.",
+    galeria: [
+      { src: "/proyectos/jothanph-portfolio.webp", alt: "Página de portfolio con las categorías Retrato y Deportiva", pie: "Portfolio por categorías, con una galería para cada tipo de sesión." },
+      { src: "/proyectos/jothanph-sesiones.webp", alt: "Página de sesiones con la agenda", pie: "Sesiones: agenda por año y mes para que cada cliente encuentre su galería." },
+      { src: "/proyectos/jothanph-tarifas.webp", alt: "Página de tarifas con tres opciones de precio", pie: "Tarifas claras: por foto, por volumen o el pack del día completo." },
+      { src: "/proyectos/jothanph-movil-inicio.webp", alt: "Inicio en el móvil", movil: true },
+      { src: "/proyectos/jothanph-movil-portfolio.webp", alt: "Portfolio en el móvil", movil: true },
+      { src: "/proyectos/jothanph-movil-sesiones.webp", alt: "Sesiones en el móvil", movil: true },
+    ],
+    estado: "Publicada · dominio propio · clientes reales",
+    estadoCorto: "Clientes reales",
+    marca: "servicio",
+    objetivo:
+      "Construir la web de un fotógrafo deportivo de Madrid y ponerla en marcha para que la use de verdad con sus clientes.",
+    como: [
+      "Hecha con Next.js (React) y TypeScript, con SQLite (Drizzle) para los datos y NextAuth para el inicio de sesión.",
+      "Incluye portfolio de fotos, agenda de sesiones con pedidos de fotos, área de clientes con login, sesiones privadas visibles solo para el cliente con permiso, reseñas, avisos al móvil y un panel de administración con cobros y estadísticas.",
+      "Las fotos se publican con marca de agua; el cliente recibe los originales al comprarlas.",
+      "Publicada en un servidor VPS propio (Linux) con Docker y HTTPS, copias de seguridad diarias cifradas y un vigilante externo que avisa si la web deja de responder.",
+      "Más de 580 tests unitarios y 87 pruebas de extremo a extremo en varios navegadores y tamaños de pantalla, y una prueba de carga en el servidor con 100 clientes simultáneos, sin errores.",
+    ],
+    estadoDetalle: [
+      "Lanzada en su dominio, jothanfotografia.es, y funcionando con clientes y sesiones de fotos reales.",
+      "El código es privado; la presentación del proyecto está en GitHub.",
+    ],
+    tecnologias: ["Next.js", "React", "TypeScript", "Tailwind", "SQLite", "Drizzle", "NextAuth", "Docker", "Linux (VPS)"],
+    ia: "Apoyo intensivo de IA en el código y en la puesta en marcha del servidor.",
+    yo: "Yo defino con el fotógrafo lo que necesita la web, pruebo cada funcionalidad y reviso el resultado antes de publicarlo.",
+    enlaces: [
+      { texto: "Ver la web", href: "https://www.jothanfotografia.es/" },
+      { texto: "Ver en GitHub", href: "https://github.com/cristian-corroto/jothanph-fotografia" },
+    ],
+  },
   {
     slug: "saferouteai",
     titulo: "SafeRouteAI",
@@ -66,38 +110,47 @@ export const proyectos: Proyecto[] = [
     ],
   },
   {
-    slug: "jothanph-fotografia",
-    titulo: "JothanPh Fotografía",
-    tipo: "Web completa",
-    fecha: "2026",
+    slug: "tu-cuidadora-canina",
+    titulo: "Tu Cuidadora Canina",
+    tipo: "Web para un negocio real",
+    fecha: "nov. 2026",
     resumen:
-      "Web de un fotógrafo de Madrid, con área de clientes, sesiones privadas y panel de administración.",
-    imagen: "/proyectos/jothanph-portada.webp",
+      "Web de una cuidadora de perros en Madrid, cercana e ilustrada, con animaciones al hacer scroll medidas una a una y contacto directo por WhatsApp.",
+    imagen: "/proyectos/cuidadora-portada.webp",
     encuadre: "captura",
-    pieImagen: "Página de inicio de la web publicada.",
-    estado: "Publicada · servidor propio",
-    estadoCorto: "Publicada",
+    pieImagen: "Portada: el título entra letra a letra y el perro se mueve con parallax.",
+    galeria: [
+      { src: "/proyectos/cuidadora-scroll.webp", alt: "Animación bajando por la web", pie: "Bajando por la web: cifras que cuentan, secciones que se deslizan unas sobre otras y una galería que avanza con el scroll." },
+      { src: "/proyectos/cuidadora-sobre-mi.webp", alt: "Sección Sobre nosotros con el arco y las cifras", pie: "El perro con gafas entra con zoom dentro del arco y las cifras suben hasta su valor." },
+      { src: "/proyectos/cuidadora-servicios.webp", alt: "Servicios con fotos reales de los perros", pie: "Servicios con fotos reales de los perros que cuida, sacadas de su Instagram." },
+      { src: "/proyectos/cuidadora-contacto.webp", alt: "Formulario que prepara el mensaje de WhatsApp", pie: "El formulario prepara el mensaje y abre WhatsApp: sin servidor ni datos guardados." },
+      { src: "/proyectos/cuidadora-movil-inicio.webp", alt: "Inicio en el móvil", movil: true },
+      { src: "/proyectos/cuidadora-movil-servicios.webp", alt: "Servicios en el móvil", movil: true },
+      { src: "/proyectos/cuidadora-movil-contacto.webp", alt: "Contacto en el móvil", movil: true },
+    ],
+    estado: "Publicada · clienta real",
+    estadoCorto: "Clienta real",
     marca: "servicio",
     objetivo:
-      "Construir la web de un fotógrafo deportivo de Madrid y ponerla en marcha para que la use de verdad con sus clientes.",
+      "Rehacer la web de un negocio de paseos, guardería de día y alojamiento de perros para que transmita cariño y confianza desde el primer segundo y convierta las visitas en mensajes de WhatsApp.",
     como: [
-      "Hecha con Next.js (React) y TypeScript, con SQLite (Drizzle) para los datos y NextAuth para el inicio de sesión.",
-      "Incluye portfolio de fotos, agenda de sesiones con pedidos de fotos, área de clientes con login, sesiones privadas visibles solo para el cliente con permiso, reseñas, avisos al móvil y un panel de administración con cobros y estadísticas.",
-      "Las fotos se publican con marca de agua; el cliente recibe los originales al comprarlas.",
-      "Publicada en un servidor VPS propio (Linux) con Docker y HTTPS, copias de seguridad diarias cifradas y un vigilante externo que avisa si la web deja de responder.",
-      "Más de 580 tests unitarios y 87 pruebas de extremo a extremo en varios navegadores y tamaños de pantalla, y una prueba de carga en el servidor con 100 clientes simultáneos, sin errores.",
+      "Partí de la primera versión de la web y de una plantilla de referencia con la estética que buscaba. Medí sus animaciones con la rueda del ratón, como lo haría un visitante, y las recreé a mano.",
+      "Apariciones de 1 s con la misma curva, una sección que se queda fija y se encoge mientras la siguiente pasa por encima, una galería que avanza en horizontal y un pie de página que entra con efecto muelle, calculado a partir de un resorte amortiguado.",
+      "Contadores que suben hasta su cifra al aparecer en pantalla, con el formato español de miles.",
+      "El formulario compone el mensaje y abre WhatsApp con todo escrito: sin servidor, sin base de datos y sin guardar datos personales.",
+      "HTML, CSS y JavaScript sin compilar, con Lenis para el scroll suave y fuentes alojadas en la propia web. En el móvil cada sección se reordena y las fotos se reencuadran para que no se tape ninguna cara.",
     ],
     estadoDetalle: [
-      "Publicada y funcionando, ya con sesiones de fotos reales.",
-      "Está en una dirección provisional; el siguiente paso es pasarle el dominio del negocio.",
-      "El código es privado; la presentación del proyecto está en GitHub.",
+      "Publicada para la clienta en Cloudflare Pages, con una dirección a nombre del negocio.",
+      "En vista previa: no aparece en Google hasta que la clienta dé el visto bueno final.",
+      "Las fotos de los perros son reales; las ilustraciones de la portada proceden de la plantilla de referencia.",
     ],
-    tecnologias: ["Next.js", "React", "TypeScript", "Tailwind", "SQLite", "Drizzle", "NextAuth", "Docker", "Linux (VPS)"],
-    ia: "Apoyo intensivo de IA en el código y en la puesta en marcha del servidor.",
-    yo: "Yo defino con el fotógrafo lo que necesita la web, pruebo cada funcionalidad y reviso el resultado antes de publicarlo.",
+    tecnologias: ["HTML", "CSS", "JavaScript", "Lenis", "IntersectionObserver", "Cloudflare Pages"],
+    ia: "Apoyo intensivo de IA en el código y en la medición de las animaciones de la referencia.",
+    yo: "Yo elegí la referencia y me empeñé en que las animaciones fueran iguales, no parecidas. Seleccioné las fotos reales de la clienta, revisé cada sección en ordenador y en móvil y pedí ajustes hasta que ningún encuadre tapaba a un perro.",
     enlaces: [
-      { texto: "Ver la web", href: "https://srv2121091.hstgr.cloud/" },
-      { texto: "Ver en GitHub", href: "https://github.com/cristian-corroto/jothanph-fotografia" },
+      { texto: "Ver la web", href: "https://tucuidadoracanina.pages.dev/" },
+      { texto: "Ver el código", href: "https://github.com/cristian-corroto/tucuidadoracanina" },
     ],
   },
   {
