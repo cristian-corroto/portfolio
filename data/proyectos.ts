@@ -227,7 +227,7 @@ export const proyectos: Proyecto[] = [
   {
     slug: "tigeros",
     titulo: "TigerOS",
-    tipo: "App de escritorio para Windows",
+    tipo: "App para Windows · con web propia",
     fecha: "2026",
     resumen:
       "Aplicación terminada y a la venta para optimizar Windows 10 y 11 al jugar: 169 ajustes en tres niveles, cada cambio apuntado, comprobado y reversible.",
@@ -239,6 +239,11 @@ export const proyectos: Proyecto[] = [
       poster: "/proyectos/tigeros-short-v3-poster.webp",
       pie: "TigerOS en 45 segundos: niveles, qué toca y qué pierdes, modo juego e historial. Montaje programado con Remotion, monitor en 3D y voz generada con IA.",
     },
+    galeria: [
+      { src: "/proyectos/tigeros-web.webp", alt: "Portada de la web de TigerOS", pie: "La web de TigerOS, en su propio dominio: qué hace la app, sus pantallas reales y cómo pedir la clave." },
+      { src: "/proyectos/tigeros-web-aljugar.webp", alt: "Sección Al jugar de la web", pie: "Al llegar a esta sección se «abre un juego» y se encienden las nueve acciones reales del modo Al jugar." },
+      { src: "/proyectos/tigeros-web-movil.webp", alt: "La web de TigerOS en el móvil", movil: true },
+    ],
     estado: "Terminada · a la venta con licencia",
     estadoCorto: "A la venta",
     marca: "servicio",
@@ -250,13 +255,14 @@ export const proyectos: Proyecto[] = [
       "Antes de cambiar nada guarda el estado anterior, comprueba cada cambio y lo apunta en un historial desde el que se deshace; lo que no tiene vuelta atrás lo avisa antes de aplicar.",
       "Modo «Al jugar»: detecta el juego al abrirlo, aparta lo que corre de fondo y, al cerrarlo, lo devuelve todo a su estado. Nunca toca el anticheat (Vanguard, EAC, VAC).",
       "Mide el rendimiento antes y después en el propio PC con PresentMon, y tiene más de 1.300 pruebas automáticas.",
+      "La web de presentación está hecha en HTML, CSS y JavaScript sin frameworks, con scroll suave (Lenis), animaciones que aparecen al llegar a cada sección y capturas reales de la app montadas en 3D. Sin cookies ni analítica, probada en PC, Android y iPhone y publicada en GitHub Pages, que la actualiza sola con cada cambio.",
     ],
     estadoDetalle: [
       "Terminada, en funcionamiento y a la venta: se distribuye con licencia, pidiendo la clave desde su web. Recibe actualizaciones.",
       "Probada en mi PC y en los de varios usuarios: más FPS y menos input lag. Cada PC mide sus propias cifras con PresentMon.",
       "Web propia en su dominio, con las pantallas reales de la app, el catálogo de ajustes y el soporte.",
     ],
-    tecnologias: ["C#", ".NET", "WPF", "Windows"],
+    tecnologias: ["C#", ".NET", "WPF", "Windows", "HTML", "CSS", "JavaScript", "Lenis", "GitHub Pages"],
     ia: "Apoyo intensivo de IA en el código y en la investigación de cada ajuste de Windows.",
     yo: "Yo decidí qué tenía que hacer y cómo controlar cada cambio, probé cada nivel en mi PC y pedí cambios hasta que nunca quedara duda de qué había tocado la app.",
     enlaces: [
