@@ -8,15 +8,15 @@
 
 <br>
 
-[![Ver el portfolio](https://img.shields.io/badge/ver%20el%20portfolio-cristiancorroto.com-07070A?style=for-the-badge&labelColor=FF3D4A)](https://cristiancorroto.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-cristian--corroto-07070A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=2AA8FF)](https://www.linkedin.com/in/cristian-corroto)
+[![Ver el portfolio](.github/readme/insignias/portfolio.svg)](https://cristiancorroto.com)
+[![LinkedIn](.github/readme/insignias/linkedin.svg)](https://www.linkedin.com/in/cristian-corroto)
 
-![Next.js](https://img.shields.io/badge/Next.js-estático-07070A?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
-![TypeScript](https://img.shields.io/badge/TypeScript-07070A?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-07070A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![Framer Motion](https://img.shields.io/badge/Framer-Motion-07070A?style=for-the-badge&logo=framer&logoColor=FFFFFF)
-![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-07070A?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![Cloudflare Pages](https://img.shields.io/badge/réplica-Cloudflare%20Pages-07070A?style=for-the-badge&logo=cloudflare&logoColor=F38020)
+![Next.js](.github/readme/insignias/nextjs.svg)
+![TypeScript](.github/readme/insignias/typescript.svg)
+![Tailwind CSS](.github/readme/insignias/tailwind.svg)
+![Framer Motion](.github/readme/insignias/framer.svg)
+![GitHub Pages](.github/readme/insignias/github-pages.svg)
+![Cloudflare Pages](.github/readme/insignias/cloudflare.svg)
 
 </div>
 
