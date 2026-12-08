@@ -49,7 +49,7 @@ Soy **Cristian Corroto**, desarrollador junior formado en Desarrollo de Aplicaci
 | **[Tu Cuidadora Canina](https://tucuidadoracanina.pages.dev/)** | Web de una cuidadora de perros en Madrid con animaciones al hacer scroll medidas una a una y contacto por WhatsApp. | 🟢 Publicada para una clienta real |
 | **[SafeRouteAI](https://saferoute.cristiancorroto.com/)** | App Android en Kotlin que muestra el riesgo de cada zona de Madrid según la hora, con una API en Python y un modelo Random Forest. Proyecto final de DAM. | 🟢 APK descargable |
 | **[REDLINE/26](https://redline.cristiancorroto.com/)** | Web del Mundial de MotoGP 2026 que se actualiza sola tras cada carrera, con GSAP y Three.js. | 🟢 Datos en tiempo real |
-| **[TigerOS](https://github.com/cristian-corroto/tigeros)** | Optimizador de Windows para jugar: tres niveles, cada cambio explicado, medido y reversible. C# y WPF. | 🟢 Terminada, en pruebas |
+| **[TigerOS](https://tigeros.cristiancorroto.com)** | Optimizador de Windows para jugar: tres niveles, cada cambio explicado, medido y reversible. C# y WPF, con [web propia](https://tigeros.cristiancorroto.com) y [código](https://github.com/cristian-corroto/tigeros). | 🟢 En funcionamiento, a la venta |
 | **[Web de SafeRouteAI](https://saferoute.cristiancorroto.com/)** | Página de presentación de la app con descarga del APK. | 🟢 Publicada |
 
 ---
