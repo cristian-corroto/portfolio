@@ -16,7 +16,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const p = proyectos.find((x) => x.slug === slug);
-  return p ? { title: `${p.titulo} · Cristian Corroto`, description: p.resumen } : {};
+  return p
+    ? { title: `${p.titulo} · Cristian Corroto`, description: p.resumen, alternates: { canonical: `/proyectos/${p.slug}/` } }
+    : {};
 }
 
 function Lista({ items, color }: { items: string[]; color: string }) {

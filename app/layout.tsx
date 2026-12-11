@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(urlSitio),
   title: titulo,
   description: descripcion,
+  // Cada página fija su propia canónica; la portada usa esta.
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "es_ES",
